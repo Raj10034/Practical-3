@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopEasy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">ShopEasy</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+    <div class="cart">
+      🛒 <span id="cartQty">0</span> items | $<span id="totalPrice">0</span>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Shop Smarter. Live Better.</h1>
+  <p>Best quality products at the best price</p>
+</section>
+
+<section class="products-section" id="products">
+  <h2>Featured Products</h2>
+
+  <div class="products-grid">
+
+    <div class="product-card">
+      <img src="C:\Users\mrraj\Downloads\iloveimg-converted\headphone.jpg" alt="Wireless Headphones">
+      <h3>Wireless Headphones</h3>
+      <p class="price">$120</p>
+
+      <div class="qty-box">
+        <button onclick="changeQty(0,-1)">−</button>
+        <span id="qty0">1</span>
+        <button onclick="changeQty(0,1)">+</button>
+      </div>
+
+      <button onclick="addToCart(120,0)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\mrraj\Downloads\iloveimg-converted\watch.jpg" alt="Smart Watch">
+      <h3>Smart Watch</h3>
+      <p class="price">$90</p>
+
+      <div class="qty-box">
+        <button onclick="changeQty(1,-1)">−</button>
+        <span id="qty1">1</span>
+        <button onclick="changeQty(1,1)">+</button>
+      </div>
+
+      <button onclick="addToCart(90,1)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\mrraj\Downloads\iloveimg-converted\mouse.jpg" alt="Gaming Mouse">
+      <h3>Gaming Mouse</h3>
+      <p class="price">$45</p>
+
+      <div class="qty-box">
+        <button onclick="changeQty(2,-1)">−</button>
+        <span id="qty2">1</span>
+        <button onclick="changeQty(2,1)">+</button>
+      </div>
+
+      <button onclick="addToCart(45,2)">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+      <img src="C:\Users\mrraj\Downloads\iloveimg-converted\SoundPot_Pro_Bluetooth_speaker.jpg" alt="Bluetooth Speaker">
+      <h3>Bluetooth Speaker</h3>
+      <p class="price">$60</p>
+
+      <div class="qty-box">
+        <button onclick="changeQty(3,-1)">−</button>
+        <span id="qty3">1</span>
+        <button onclick="changeQty(3,1)">+</button>
+      </div>
+
+      <button onclick="addToCart(60,3)">Add to Cart</button>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 ShopEasy | Designed with ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
